@@ -1,7 +1,5 @@
 # ClaudeIt - Claude API Billing Monitor
 
-![CI](https://github.com/ludoplex/claudeit/workflows/CI/badge.svg)
-
 ClaudeIt is a comprehensive audit logging and billing monitor for the Anthropic Claude API. It helps you track API usage, costs, and maintain detailed logs that can be used for refund claims per Anthropic's Terms of Service.
 
 ## Primary Implementation: Enhanced Gateway
@@ -47,7 +45,7 @@ For simpler use cases, alternative implementations are available in the `impleme
 - Comprehensive dashboard and statistics
 - Full export capabilities (JSON and CSV)
 - Support for all Claude models including **Opus 4.5**
-- 23 unit tests, CI/CD ready
+- 23 unit tests
 - **Best for:** Professional use, compliance, complete audit trails
 
 ### ⚡ Lite Implementation (implementations/index-lite.html + app-lite.js)
@@ -82,7 +80,6 @@ See [implementations/README.md](implementations/README.md) for detailed comparis
 - 📤 **Export Functionality**: Export logs in JSON or CSV format for record-keeping
 - 🔒 **Privacy-First**: All data stored locally - your API key never leaves your device
 - ✅ **Comprehensive Testing**: Full test suite with high coverage
-- 🚀 **CI/CD Ready**: GitHub Actions workflows for automated testing
 
 ## Live Demo
 
@@ -109,7 +106,7 @@ No installation required - just open in your browser and start monitoring!
 
 ### Option 4: Deploy Your Own GitHub Pages
 
-Fork this repository and enable GitHub Pages in Settings → Pages → Source: GitHub Actions. The deployment workflow will automatically publish to `https://[your-username].github.io/claudeit/`
+Fork this repository and enable GitHub Pages in Settings → Pages → Source: Deploy from a branch → `main` / root. GitHub then publishes to `https://[your-username].github.io/claudeit/`
 
 ### Option 5: Static Hosting
 Deploy to any static hosting service:
@@ -187,13 +184,8 @@ Tests include:
 - HTML escaping and security
 - UI updates and rendering
 
-## CI/CD
-
-The project includes GitHub Actions workflows for:
-- Automated testing on Node.js 18.x and 20.x
-- ESLint code quality checks
-- Code coverage reporting
-- Build verification
+No hosted CI runs for this repository. Run `npm ci`, `npm run lint` and `npm test` before you push. A push no longer
+updates the live site.
 
 ## Refund Documentation
 

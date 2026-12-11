@@ -73,7 +73,7 @@ ClaudeIt is a Puter.js application designed for auditing Anthropic Claude API us
 
 ### ✅ CI/CD Pipeline
 
-**GitHub Actions Workflow:** `.github/workflows/ci.yml`
+**GitHub Actions Workflow:** `.github/workflows/ci.yml` (removed 2026-12-11; run the tests locally)
 
 **Pipeline Features:**
 - Multi-version testing (Node.js 18.x and 20.x)
@@ -182,8 +182,6 @@ claudeit/
 ├── tests/
 │   ├── app.test.js                  # 23 unit tests
 │   └── setup.js                     # Jest configuration
-├── .github/workflows/
-│   └── ci.yml                       # GitHub Actions CI
 ├── .eslintrc.js                     # ESLint configuration
 ├── .gitignore                       # Git ignore rules
 ├── CONTRIBUTING.md                  # Developer guide
